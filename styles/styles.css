@@ -318,6 +318,38 @@ max-height: clamp(330px, 25vw, 400px);
   object-fit: cover;
   display: block;
 }
+
+.redesign-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(203, 184, 157, 0.12);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 15px rgba(203, 184, 157, 0.15);
+  animation: pulseBadge 3s infinite ease-in-out;
+}
+
+.redesign-badge .badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #22c55e;
+  box-shadow: 0 0 8px #22c55e;
+}
+
+@keyframes pulseBadge {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.02); opacity: 0.9; }
+}
+
 .hero h1{
   font-family:'Playfair Display', serif;
 font-size: clamp(3.25rem, 5vw, 4rem);
