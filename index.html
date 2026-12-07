@@ -1,143 +1,426 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio do desenvolvedor de software full stack Renan Rodrigues.">
-  <meta name="google-site-verification" content="ZhQOLM-VNDFhZ9MMUUPkzVs6rUokqgNQ9v1E1kHankk">
-  <meta property="og:site_name" content="Renan Rodrigues">
-  <meta property="og:title" content="Renan Rodrigues - Desenvolvedor Full Stack">
-  <meta property="og:description" content="Portfólio do desenvolvedor de software full stack Renan Rodrigues.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.devrenanrodrigues.com/">
-  <meta property="og:image" content="https://www.devrenanrodrigues.com/assets/img/img-inicio.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Renan Rodrigues - Desenvolvedor Full Stack">
-  <meta name="twitter:description" content="Portfólio do desenvolvedor de software full stack Renan Rodrigues.">
-  <meta name="twitter:image" content="https://www.devrenanrodrigues.com/assets/img/img-inicio.webp">
-  <meta name="keywords" content="Desenvolvedor Full Stack, Portfólio, JavaScript, TypeScript, React, Node.js">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://www.devrenanrodrigues.com/">
-  <link rel="icon" href="assets/img/logo.png">
-  <title>Renan Rodrigues | Desenvolvedor Full Stack</title>
+<html lang="pt-BR">
 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Renan Rodrigues, Desenvolvedor Backend Java focado em Spring Boot, APIs REST, PostgreSQL, Docker e Arquitetura Limpa." />
+  <meta name="keywords" content="Desenvolvedor Backend, Java, Spring Boot, PostgreSQL, Docker, APIs REST, Microsserviços, Portfólio, Renan Rodrigues" />
+  <meta name="author" content="Renan Rodrigues" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="ZhQOLM-VNDFhZ9MMUUPkzVs6rUokqgNQ9v1E1kHankk" />
+  <meta name="theme-color" content="#dad8d3" />
+  <link rel="canonical" href="https://www.devrenanrodrigues.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://www.devrenanrodrigues.com/" />
+  <meta property="og:site_name" content="Renan Rodrigues" />
+  <meta property="og:title" content="Renan Rodrigues | Desenvolvedor Backend Java" />
+  <meta property="og:description" content="Portfólio de Renan Rodrigues, Desenvolvedor Backend Java focado em Spring Boot, APIs REST, PostgreSQL e Arquitetura Limpa." />
+  <meta property="og:image" content="https://www.devrenanrodrigues.com/imgs/img-inicio.webp" />
+  <meta property="og:image:alt" content="Portfólio de Renan Rodrigues, Desenvolvedor Backend Java" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Renan Rodrigues | Desenvolvedor Backend Java" />
+  <meta name="twitter:description" content="Portfólio de Renan Rodrigues, Desenvolvedor Backend Java focado em Spring Boot, APIs REST, PostgreSQL e Arquitetura Limpa." />
+  <meta name="twitter:image" content="https://www.devrenanrodrigues.com/imgs/img-inicio.webp" />
+  <title>Renan Rodrigues | Desenvolvedor Backend Java</title>
+  <link rel="icon" type="image/png" href="assets/img/logo.png?v=2" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/img/logo.png?v=2" />
+  <link rel="preload" as="image" href="imgs/img-sobre.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/home.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Renan Rodrigues",
-    "alternateName": "Renan Rodrigues",
-    "url": "https://www.devrenanrodrigues.com/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Renan Rodrigues",
+        "alternateName": "Renan Rodrigues Portfólio",
+        "url": "https://www.devrenanrodrigues.com/",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "Person",
+        "name": "Renan Rodrigues",
+        "url": "https://www.devrenanrodrigues.com/",
+        "image": "https://www.devrenanrodrigues.com/imgs/img-inicio.webp",
+        "jobTitle": "Desenvolvedor Backend Java",
+        "email": "mailto:contato@devrenanrodrigues.com",
+        "sameAs": [
+          "https://github.com/devrnrodrigues/",
+          "https://www.linkedin.com/in/devrenanrodrigues/"
+        ],
+        "knowsAbout": [
+          "Java",
+          "Spring Boot",
+          "Spring Security",
+          "PostgreSQL",
+          "Hibernate",
+          "Docker",
+          "APIs REST"
+        ]
+      }
+    ]
   }
   </script>
-
-  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
-  <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body>
-  <div class="background-glow"></div>
+  <div id="cursor">
+    <span class="cursor__content">
+      <span class="cursor__text"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7" />
+        <path d="M7 7h10v10" />
+      </svg>
+    </span>
+  </div>
+  <svg class="grain" width="0" height="0">
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+    </filter>
+  </svg>
+  <div class="grain grain--layer"></div>
 
-  <header class="site-header">
-    <div class="container nav-container">
-      <a href="#" class="brand">
-        <span class="brand-avatar">RR</span>
-        <span class="brand-name">Renan Rodrigues</span>
+  <nav class="nav" id="nav">
+    <div class="nav__logo">Renan</div>
+    <div class="nav__right">
+      <div class="nav__links">
+        <a href="#work" class="nav__link" data-hover>Projetos</a>
+        <a href="#blog" class="nav__link" data-hover>Blog</a>
+        <a href="#contact" class="nav__link" data-hover>Contato</a>
+      </div>
+      <a href="#contact" class="nav__cta" data-hover>
+        Fale comigo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+    </div>
+  </nav>
+
+  <div class="hero-journey-flow">
+    <header class="hero">
+      <canvas id="canvas"></canvas>
+
+      <div class="hero__floaters">
+        <div class="floater floater--a"></div>
+        <div class="floater floater--b"></div>
+        <div class="floater floater--c"></div>
+        <div class="floater floater--d"></div>
+      </div>
+
+      <div class="switch-container" id="switchContainer">
+        <label class="switch" title="Ligar/Desligar efeito">
+          <input type="checkbox" id="toggleEffect" checked />
+          <span class="slider" data-hover></span>
+        </label>
+      </div>
+
+      <div class="wrap hero__inner">
+        <h1 class="hero__real-title">Desenvolvedor Backend<br />Java.</h1>
+        <h1 class="hero__title-placeholder" id="titlePlaceholder">Desenvolvedor Backend<br />Java.</h1>
+        <p class="hero__sub">Construindo base sólida no desenvolvimento Java e Spring Boot focado em projetar APIs seguras, eficientes e testáveis.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn-primary" data-hover>
+            <span>Vamos conversar</span>
+            <span class="btn-primary__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </span>
+          </a>
+          <a href="#work" class="link-cta" data-hover>Ver projetos</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="about" id="about">
+      <div class="wrap about__inner">
+        <div class="about__media">
+          <div class="about__photo-wrapper" id="aboutPhotoWrapper">
+            <canvas class="about__cloth" id="aboutCloth" role="img" aria-label="Bandeira interativa com foto de Renan Rodrigues"></canvas>
+            <img src="imgs/img-sobre.webp" alt="Foto de Renan Rodrigues" class="about__photo about__photo--fallback" id="aboutFallbackImg" loading="lazy" />
+          </div>
+        </div>
+        <div class="about__content">
+          <h2 class="about__title">Olá, me chamo Renan.</h2>
+          <div class="about__text">
+            <p>
+              Estou me especializando em <strong>Backend</strong>, com <strong>Java e Spring Boot</strong>, com foco na construção de APIs performáticas, seguras e com boa cobertura de testes. Além do <strong>Backend</strong>, também possuo conhecimento em frontend e boas práticas de UI/UX.
+            </p>
+            <p>
+              Tenho experiência prática no ecossistema Spring utilizando autenticação via JWT, controle de acesso, documentação com Swagger, observabilidade com Spring Boot Actuator, conteinerização com Docker, persistência com JPA e Hibernate e validação de regras de negócio com JUnit e Mockito.
+            </p>
+            <p>
+              Costumo utilizar Inteligência Artificial para automatizar tarefas repetitivas, acelerar o fluxo de desenvolvimento e aprender novos conceitos. Além de projetos práticos e acadêmicos no GitHub, tive vivência na Stefanini IT como Aprendiz <strong>Java</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack" id="stack">
+      <div class="wrap">
+        <div class="stack__header">
+          <h2 class="stack__title">Minha especialização</h2>
+        </div>
+
+        <div class="stack__grid">
+          <article class="stack-card">
+            <div class="stack-card__header">
+              <div class="stack-card__icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="stack-card__meta">
+                <span class="stack-card__tech">Java</span>
+                <h3 class="stack-card__heading">Linguagem Base &amp; Lógica Sólida</h3>
+              </div>
+            </div>
+            <p class="stack-card__text">
+              A fundação dos meus projetos. Foco em orientação a objetos, código limpo e aproveitamento dos recursos modernos da linguagem.
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card__header">
+              <div class="stack-card__icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <div class="stack-card__meta">
+                <span class="stack-card__tech">Spring Boot</span>
+                <h3 class="stack-card__heading">Agilidade no Backend</h3>
+              </div>
+            </div>
+            <p class="stack-card__text">
+              Utilizado para estruturar e acelerar o desenvolvimento de aplicações web e microsserviços de forma produtiva e padronizada.
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card__header">
+              <div class="stack-card__icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div class="stack-card__meta">
+                <span class="stack-card__tech">Hibernate (JPA)</span>
+                <h3 class="stack-card__heading">Persistência Eficiente</h3>
+              </div>
+            </div>
+            <p class="stack-card__text">
+              Mapeamento objeto-relacional inteligente para gerenciar o banco de dados com agilidade, boas práticas e consultas otimizadas.
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card__header">
+              <div class="stack-card__icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div class="stack-card__meta">
+                <span class="stack-card__tech">Spring Security</span>
+                <h3 class="stack-card__heading">Segurança e Autenticação</h3>
+              </div>
+            </div>
+            <p class="stack-card__text">
+              Implementação de barreiras de proteção robustas, controle de acesso e autenticação segura (como JWT) para proteger as APIs.
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card__header">
+              <div class="stack-card__icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div class="stack-card__meta">
+                <span class="stack-card__tech">PostgreSQL</span>
+                <h3 class="stack-card__heading">Banco de Dados Confiável</h3>
+              </div>
+            </div>
+            <p class="stack-card__text">
+              Modelagem e gerenciamento de dados relacionais com foco em integridade, performance e consultas bem estruturadas.
+            </p>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card__header">
+              <div class="stack-card__icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <div class="stack-card__meta">
+                <span class="stack-card__tech">Docker</span>
+                <h3 class="stack-card__heading">Ambientes Padronizados</h3>
+              </div>
+            </div>
+            <p class="stack-card__text">
+              Containerização de aplicações e bancos de dados para garantir que o ambiente de desenvolvimento seja idêntico ao de produção.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="cases" id="work" data-dark-section>
+    <div class="section-head">
+      <h2>Projetos principais</h2>
+      <a href="https://github.com/devrnrodrigues?tab=repositories" target="_blank" rel="noopener noreferrer" class="link-cta" data-hover>
+        Ver todos
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      </a>
+    </div>
+    <div class="case-grid">
+      <a href="projeto.html?id=goal-management" class="case-card" data-hover data-cursor="Ver projeto">
+        <div class="case-thumb" style="--g1:#4a5259; --g2:#1e2226;">
+          <img src="imgs/goal-management.jpg" alt="Goal Management" loading="lazy" />
+        </div>
+        <div class="case-info">
+          <div class="case-tags">
+            <span class="tag">Java 21</span>
+            <span class="tag">Spring Boot 4</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Flyway</span>
+            <span class="tag">React 19</span>
+          </div>
+          <div class="case-header-row">
+            <div class="case-meta">
+              <h3>GOAL MANAGEMENT</h3>
+              <span class="case-desc">Plataforma web e API REST para gestão estratégica de metas e tarefas, com painel analítico, quadros Kanban, calendário de prazos, auditoria e controle de acesso por meta.</span>
+            </div>
+          </div>
+        </div>
       </a>
 
-      <div class="status-indicator">
-        <span class="pulse-dot"></span>
-        <span>Redesign v2 &bull; Nova versão em construção</span>
-      </div>
+      <a href="projeto.html?id=travel-app" class="case-card" data-hover data-cursor="Ver projeto">
+        <div class="case-thumb" style="--g1:#57544c; --g2:#242422;">
+          <img src="imgs/travel-app.jpg" alt="Travel App" loading="lazy" />
+        </div>
+        <div class="case-info">
+          <div class="case-tags">
+            <span class="tag">Java 25</span>
+            <span class="tag">Spring Boot 4</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Cloudinary</span>
+            <span class="tag">React Native</span>
+          </div>
+          <div class="case-header-row">
+            <div class="case-meta">
+              <h3>TRAVEL APP</h3>
+              <span class="case-desc">Ecossistema mobile e API REST de viagens com exploração de destinos, clima ao vivo, cotação de voos em tempo real, avaliações com fotos e coleções pessoais.</span>
+            </div>
+          </div>
+        </div>
+      </a>
 
-      <nav class="nav-links">
-        <a href="https://github.com/devrnrodrigues/" target="_blank" rel="noopener" aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/devrenanrodrigues/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin"></i>
-        </a>
-        <a href="https://wa.me/5521976333733" target="_blank" rel="noopener" class="btn btn-sm">
-          Contato
-        </a>
-      </nav>
+      <a href="projeto.html?id=music-analyser" class="case-card" data-hover data-cursor="Ver projeto">
+        <div class="case-thumb" style="--g1:#524d47; --g2:#201e1b;">
+          <img src="imgs/music-analyser.jpg" alt="Music Analyser" loading="lazy" />
+        </div>
+        <div class="case-info">
+          <div class="case-tags">
+            <span class="tag">Python</span>
+            <span class="tag">DuckDB</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Tkinter</span>
+          </div>
+          <div class="case-header-row">
+            <div class="case-meta">
+              <h3>MUSIC ANALYSER</h3>
+              <span class="case-desc">Aplicativo desktop em Python para análise de grandes volumes de dados musicais em múltiplos formatos, com limpeza automática, DuckDB em streaming e visualização em gráficos.</span>
+            </div>
+          </div>
+        </div>
+      </a>
     </div>
-  </header>
+  </section>
 
-  <main class="container">
-    <section class="hero-section">
-      <div class="badge-pill">
-        <span>🚀 Nova Arquitetura &bull; Branch Redesign</span>
-      </div>
+  <section class="content">
+    <div class="content__stripe"></div>
+    <div class="wrap content__inner">
+      <h2>Gostou do meu perfil?</h2>
+      <p>Vamos transformar essa visita em uma conversa. Estou disponível para trabalhos remotos, híbridos ou presenciais. Procuro posições de Júnior ou Estágio.</p>
+      <a href="#contact" class="btn-primary" data-hover>
+        <span>Vamos conversar</span>
+        <span class="btn-primary__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </span>
+      </a>
+    </div>
+  </section>
 
-      <h1 class="hero-title">
-        Engenharia de Software &<br>
-        <span class="gradient-text">Desenvolvimento Full Stack</span>
-      </h1>
+  <div class="clients">
+    <div class="wrap clients__wrap">
+      <div class="clients__track" id="clientsTrack"></div>
+    </div>
+  </div>
 
-      <p class="hero-description">
-        Estética anterior 100% resetada. Base limpa, moderna e minimalista pronta para receber
-        o novo design, novos projetos e nova estrutura de conteúdo.
-      </p>
-
-      <div class="hero-actions">
-        <a href="https://github.com/devrnrodrigues/" target="_blank" rel="noopener" class="btn btn-primary">
-          <i class="fa-brands fa-github"></i> Ver GitHub
-        </a>
-        <a href="https://wa.me/5521976333733" target="_blank" rel="noopener" class="btn btn-secondary">
-          <i class="fa-brands fa-whatsapp"></i> Falar Comigo
-        </a>
-      </div>
-    </section>
-
-    <section class="blueprint-section">
-      <div class="section-header">
-        <span class="section-tag">// PRÓXIMAS SEÇÕES</span>
-        <h2>Estrutura em Construção</h2>
-        <p>Selecione por onde você quer começar a remodelar:</p>
-      </div>
-
-      <div class="blueprint-grid">
-        <div class="blueprint-card">
-          <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
-          <h3>Projetos em Destaque</h3>
-          <p>ListProgress, MusicAnalyser, TrackGym com novos mockups, tags interativas e links diretos.</p>
-          <span class="card-status">Aguardando novo layout</span>
+  <footer id="contact" data-dark-section>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col">
+          <h4>Portfólio</h4>
+          <a href="#" data-hover>Início</a>
+          <a href="#blog" data-hover>Blog</a>
+          <a href="#work" data-hover>Projetos</a>
+          <a href="#contact" data-hover>Contato</a>
         </div>
-
-        <div class="blueprint-card">
-          <div class="card-icon"><i class="fa-solid fa-code"></i></div>
-          <h3>Stack & Habilidades</h3>
-          <p>TypeScript, React, Node.js, Express, PostgreSQL e boas práticas de arquitetura.</p>
-          <span class="card-status">Aguardando novo layout</span>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="mailto:contato@devrenanrodrigues.com" data-hover>Email</a>
+          <a href="https://github.com/devrnrodrigues/" target="_blank" rel="noopener noreferrer" data-hover>GitHub</a>
+          <a href="https://www.linkedin.com/in/devrenanrodrigues/" target="_blank" rel="noopener noreferrer" data-hover>LinkedIn</a>
         </div>
-
-        <div class="blueprint-card">
-          <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
-          <h3>Trajetória & Experiência</h3>
-          <p>Timeline profissional com histórico de atuação, aprendizados e conquistas.</p>
-          <span class="card-status">Aguardando novo layout</span>
-        </div>
-
-        <div class="blueprint-card">
-          <div class="card-icon"><i class="fa-solid fa-paper-plane"></i></div>
-          <h3>Contato & Conexões</h3>
-          <p>Formulário direto ou botões rápidos para WhatsApp, LinkedIn, GitHub e e-mail.</p>
-          <span class="card-status">Aguardando novo layout</span>
+        <div class="footer-col">
+          <h4>Projetos</h4>
+          <a href="projeto.html?id=travel-app" data-hover>Travel App</a>
+          <a href="projeto.html?id=goal-management" data-hover>Goal Management</a>
+          <a href="projeto.html?id=music-analyser" data-hover>Music Analyser</a>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <p>© 2026 Renan Rodrigues &bull; Nova versão em desenvolvimento na branch <code>redesign</code>.</p>
-      <div class="footer-socials">
-        <a href="https://github.com/devrnrodrigues/" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/devrenanrodrigues/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="https://wa.me/5521976333733" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+      <div class="footer-bottom">
+        <span>® 2026 Renan Rodrigues</span>
+        <span>Feito em algum lugar tranquilo..</span>
       </div>
     </div>
   </footer>
+
+  <script defer src="scripts/common.js"></script>
+  <script defer src="scripts/home.js"></script>
+  <script defer src="scripts/hero-particles.js"></script>
+  <script defer src="scripts/about-cloth.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Detalhes técnicos, telas e arquitetura dos projetos desenvolvidos por Renan Rodrigues, Desenvolvedor Backend Java." />
+  <meta name="keywords" content="Projetos Java, Spring Boot, APIs REST, PostgreSQL, React, React Native, Python, DuckDB, Renan Rodrigues" />
+  <meta name="author" content="Renan Rodrigues" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="ZhQOLM-VNDFhZ9MMUUPkzVs6rUokqgNQ9v1E1kHankk" />
+  <meta name="theme-color" content="#dad8d3" />
+  <link rel="canonical" id="canonicalLink" href="https://www.devrenanrodrigues.com/projeto.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Renan Rodrigues" />
+  <meta property="og:url" content="https://www.devrenanrodrigues.com/projeto.html" />
+  <meta property="og:title" content="Projetos | Renan Rodrigues" />
+  <meta property="og:description" content="Detalhes técnicos, telas e arquitetura dos projetos desenvolvidos por Renan Rodrigues." />
+  <meta property="og:image" content="https://www.devrenanrodrigues.com/imgs/img-inicio.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projetos | Renan Rodrigues" />
+  <meta name="twitter:description" content="Detalhes técnicos, telas e arquitetura dos projetos desenvolvidos por Renan Rodrigues." />
+  <meta name="twitter:image" content="https://www.devrenanrodrigues.com/imgs/img-inicio.webp" />
+  <title>Projeto | Renan Rodrigues</title>
+  <link rel="icon" type="image/png" href="assets/img/logo.png?v=2" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/img/logo.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/projeto.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Detalhes de Projetos | Renan Rodrigues",
+    "url": "https://www.devrenanrodrigues.com/projeto.html",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Person",
+      "name": "Renan Rodrigues",
+      "url": "https://www.devrenanrodrigues.com/"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <div id="cursor">
+    <span class="cursor__content">
+      <span class="cursor__text"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7" />
+        <path d="M7 7h10v10" />
+      </svg>
+    </span>
+  </div>
+
+  <svg class="grain" width="0" height="0">
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+    </filter>
+  </svg>
+  <div class="grain grain--layer"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav__left">
+      <a href="index.html" class="nav__logo" data-hover>Renan</a>
+      <span class="nav__divider" aria-hidden="true"></span>
+      <a href="index.html#work" class="nav__back" data-hover>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 12H5" />
+          <path d="m12 19-7-7 7-7" />
+        </svg>
+        Voltar aos projetos
+      </a>
+    </div>
+    <div class="nav__right">
+      <div class="nav__links">
+        <a href="#visao-geral" class="nav__link" data-hover>Visão geral</a>
+        <a href="#telas" class="nav__link" data-hover>Telas</a>
+        <a href="#arquitetura" class="nav__link" data-hover>Arquitetura</a>
+      </div>
+      <a href="index.html#contact" class="nav__cta" data-hover>
+        Fale comigo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+    </div>
+  </nav>
+
+  <div class="light-flow">
+    <header class="case-hero">
+      <div class="wrap">
+        <div class="case-hero__topbar">
+          <span class="case-hero__eyebrow" id="projectIndex">PROJETO 01 / 03</span>
+          <div class="project-switcher" role="navigation" aria-label="Trocar projeto">
+            <a href="projeto.html?id=goal-management" class="project-switcher__btn" data-project-tab="goal-management" data-hover>Goal Management</a>
+            <a href="projeto.html?id=travel-app" class="project-switcher__btn" data-project-tab="travel-app" data-hover>Travel App</a>
+            <a href="projeto.html?id=music-analyser" class="project-switcher__btn" data-project-tab="music-analyser" data-hover>Music Analyser</a>
+          </div>
+        </div>
+
+        <h1 class="case-hero__title" id="projectTitle">GOAL MANAGEMENT</h1>
+
+        <div class="case-hero__lead-row">
+          <p class="case-hero__lead" id="projectLead"></p>
+          <div class="case-hero__actions" id="projectActions">
+            <a href="https://github.com/devrnrodrigues" target="_blank" rel="noopener noreferrer" class="btn-primary" id="projectRepoBtn" data-hover>
+              <span id="projectRepoLabel">Ver repositório</span>
+              <span class="btn-primary__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-outline btn-outline--external is-hidden-action" id="projectSecondaryRepoBtn" data-hover>
+              <span id="projectSecondaryRepoLabel">Repositório Frontend</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+            <a href="#telas" class="btn-outline" id="exploreScreensBtn" data-hover>
+              Explorar telas
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-item">
+            <span class="meta-item__label">Papel</span>
+            <span class="meta-item__value" id="metaRole"></span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-item__label">Ano</span>
+            <span class="meta-item__value" id="metaYear"></span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-item__label">Categoria</span>
+            <span class="meta-item__value" id="metaCategory"></span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-item__label">Stack Principal</span>
+            <span class="meta-item__value" id="metaStack"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-stage">
+      <div class="wrap--wide">
+        <div class="hero-stage__frame reveal" id="heroStageFrame" data-lightbox-index="0" data-cursor="Ampliar" data-hover>
+          <img id="projectCover" src="" alt="" />
+        </div>
+        <div class="hero-stage__caption">
+          <span id="projectCoverCaption"></span>
+          <span class="hero-stage__hint">Clique em qualquer tela para ampliar</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section" id="visao-geral">
+      <div class="wrap">
+        <div class="editorial-grid reveal">
+          <aside class="editorial-aside">
+            <span class="section-index">01 · Visão geral</span>
+            <h2 id="overviewHeading">O desafio &amp; a solução proposta</h2>
+          </aside>
+          <div class="editorial-body">
+            <div class="editorial-paragraphs" id="overviewParagraphs"></div>
+            <div class="metrics-grid" id="metricsGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="gallery-section" id="telas" data-dark-section>
+    <div class="wrap--wide">
+      <div class="gallery-head reveal">
+        <div class="gallery-head__left">
+          <span class="section-index">02 · Interface &amp; Telas</span>
+          <h2>Exploração visual do sistema</h2>
+        </div>
+        <p class="gallery-head__note" id="galleryNote">
+          Telas reais da aplicação organizadas por fluxo principal.
+        </p>
+      </div>
+
+      <div class="screens-stack" id="screensStack"></div>
+    </div>
+  </section>
+
+  <div class="light-flow">
+    <section class="editorial-section" id="arquitetura">
+      <div class="wrap">
+        <div class="editorial-grid reveal">
+          <aside class="editorial-aside">
+            <span class="section-index">03 · Engenharia</span>
+            <h2>Arquitetura &amp; decisões técnicas</h2>
+            <p class="editorial-aside__note" id="archNote">
+              Decisões estruturais, segurança, persistência e organização do projeto.
+            </p>
+          </aside>
+          <div>
+            <div class="arch-grid" id="archGrid"></div>
+            <div class="stack-strip" id="stackStrip"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer id="contact" data-dark-section>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-col">
+          <h4>Portfólio</h4>
+          <a href="index.html#" data-hover>Início</a>
+          <a href="index.html#about" data-hover>Sobre</a>
+          <a href="index.html#work" data-hover>Projetos</a>
+          <a href="index.html#contact" data-hover>Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="mailto:contato@devrenanrodrigues.com" data-hover>Email</a>
+          <a href="https://github.com/devrnrodrigues/" target="_blank" rel="noopener noreferrer" data-hover>GitHub</a>
+          <a href="https://www.linkedin.com/in/devrenanrodrigues/" target="_blank" rel="noopener noreferrer" data-hover>LinkedIn</a>
+        </div>
+        <div class="footer-col">
+          <h4>Projetos</h4>
+          <a href="projeto.html?id=goal-management" data-hover>Goal Management</a>
+          <a href="projeto.html?id=travel-app" data-hover>Travel App</a>
+          <a href="projeto.html?id=music-analyser" data-hover>Music Analyser</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>® 2026 Renan Rodrigues</span>
+        <span>Feito em algum lugar tranquilo..</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div class="lightbox__topbar">
+      <span class="lightbox__counter" id="lightboxCounter">1 / 5</span>
+      <button type="button" class="lightbox__close" id="lightboxClose" data-hover>Fechar · ESC</button>
+    </div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Imagem anterior" data-hover>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6" />
+        </svg>
+      </button>
+      <div class="lightbox__img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox__caption" id="lightboxCaption"></div>
+      </div>
+      <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Próxima imagem" data-hover>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script defer src="scripts/common.js"></script>
+  <script defer src="scripts/projects-data.js"></script>
+  <script defer src="scripts/projeto.js"></script>
+</body>
+
+</html>
